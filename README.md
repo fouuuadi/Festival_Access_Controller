@@ -13,6 +13,7 @@ clair pour l'agent d'accueil (LED, buzzer, écran).
 ```
 controller/   Code embarqué : machine à états pure (aucune dépendance)
 tests/        Tests pytest des scénarios exigés par le sujet
+wokwi/        Simulation ESP32 (firmware MicroPython + câblage virtuel)
 docs/         Documentation technique (diagramme d'états, scénarios)
 ```
 
@@ -48,4 +49,12 @@ ruff check .
 
 ## Simulation Wokwi
 
-_À venir — voir `docs/`._
+Le contrôleur tourne sur un ESP32 simulé dans le navigateur : 4 boutons
+présentent les billets (valide, déjà utilisé, inconnu, trame corrompue),
+LED + buzzer + écran OLED restituent la décision, et le moniteur série
+trace chaque transition de la machine à états.
+
+**▶ Démo en ligne (rien à installer) :
+<https://wokwi.com/projects/470454122136604673>**
+
+Instructions détaillées et câblage : [`wokwi/README.md`](wokwi/README.md).
