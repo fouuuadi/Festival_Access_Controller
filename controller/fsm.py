@@ -9,7 +9,10 @@ La machine est définie par une table de transitions explicite
 table est impossible, quel que soit l'enchaînement des entrées.
 """
 
-from controller import tickets
+try:
+    from controller import tickets
+except ImportError:  # MicroPython : fichiers à plat sur le flash, pas de package
+    import tickets
 
 # --- États -----------------------------------------------------------------
 IDLE = "IDLE"  # attente d'un billet

@@ -5,6 +5,7 @@ pythonpath = ["."]
 [tool.ruff]
 target-version = "py312"
 line-length = 100
+extend-exclude = ["wokwi/ssd1306.py"]  # pilote vendored (micropython-lib)
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "UP", "B", "SIM"]
