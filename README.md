@@ -14,8 +14,11 @@ clair pour l'agent d'accueil (LED, buzzer, écran).
 controller/   Code embarqué : machine à états pure (aucune dépendance)
 tests/        Tests pytest des scénarios exigés par le sujet
 wokwi/        Simulation ESP32 (firmware MicroPython + câblage virtuel)
-docs/         Documentation technique (diagramme d'états, scénarios)
+docs/         Documentation technique (diagramme d'états, scénarios, captures)
 ```
+
+📄 **[Documentation technique complète](docs/documentation-technique.md)** —
+architecture, diagramme d'états, scénarios illustrés, données d'exemple.
 
 Le cœur (`controller/fsm.py`) est écrit en Python pur compatible MicroPython :
 le même code est testé sur machine (pytest) et exécuté sur l'ESP32 simulé
